@@ -5756,7 +5756,7 @@
 <!-- d_saaq_note -->
 <g id="node145" class="node">
 <title>d_saaq_note</title>
-<g id="a_node145"><a xlink:href="https://github.com/OpenMobilityData/Quebec-vehicle-registrations/blob/main/docs/vehicle_registrations_note_en.pdf" xlink:title="« Vehicle registrations in Québec,\n2011–2024: joining the SAAQ&#39;s open\ndata with the files released under\nthe access Act, with the SAAQ&#39;s\npublished tables for 2023–2025 and\nthe historical record for Montréal\n», by Rick Hoge, PhD: note (with a\nlay summary) and slide deck,\nEnglish, first version of November\n11, 2026, revised December 6, 2026\n(v2026&#45;12&#45;06&#45;17&#45;51&#45;40); method,\ntest on published years and\nagainst the SAAQ&#39;s published\ncounts of 2023–2024, results (with\nthe island of Montréal from 1980\nand the long record from 1899),\nlimits; every number read from the\ntables at build time\n[2026&#45;11&#45;10]" target="_blank">
+<g id="a_node145"><a xlink:href="https://github.com/OpenMobilityData/Quebec-vehicle-registrations/blob/main/docs/vehicle_registrations_note_en.pdf" xlink:title="« Vehicle registrations in Québec,\n2011–2024: joining the SAAQ&#39;s open\ndata with the files released under\nthe access Act, with the SAAQ&#39;s\npublished tables for 2023–2025 and\nthe historical record for Montréal\n», by Rick Hoge, PhD: note (with a\nlay summary) and slide deck,\nEnglish, first version of November\n11, 2026, revised December 6, 2026\n(v2026&#45;12&#45;06&#45;18&#45;41&#45;45); method,\ntest on published years and\nagainst the SAAQ&#39;s published\ncounts of 2023–2024, results (with\nthe island of Montréal from 1980\nand the long record from 1899),\nlimits; every number read from the\ntables at build time\n[2026&#45;11&#45;10]" target="_blank">
 <polygon fill="#fff3e8" stroke="#9aa0a6" stroke-width="0.6" points="5194.92,-4646.75 5035.67,-4646.75 5035.67,-4453.5 5200.92,-4453.5 5200.92,-4640.75 5194.92,-4646.75"/>
 <polyline fill="none" stroke="#9aa0a6" stroke-width="0.6" points="5194.92,-4646.75 5194.92,-4640.75"/>
 <polyline fill="none" stroke="#9aa0a6" stroke-width="0.6" points="5200.92,-4640.75 5194.92,-4640.75"/>
@@ -5770,7 +5770,7 @@
 <text text-anchor="middle" x="5118.29" y="-4565.95" font-family="Helvetica,sans-Serif" font-size="9.00">lay summary) and slide deck,</text>
 <text text-anchor="middle" x="5118.29" y="-4556.2" font-family="Helvetica,sans-Serif" font-size="9.00">English, first version of November</text>
 <text text-anchor="middle" x="5118.29" y="-4546.45" font-family="Helvetica,sans-Serif" font-size="9.00">11, 2026, revised December 6, 2026</text>
-<text text-anchor="middle" x="5118.29" y="-4536.7" font-family="Helvetica,sans-Serif" font-size="9.00">(v2026&#45;12&#45;06&#45;17&#45;51&#45;40); method,</text>
+<text text-anchor="middle" x="5118.29" y="-4536.7" font-family="Helvetica,sans-Serif" font-size="9.00">(v2026&#45;12&#45;06&#45;18&#45;41&#45;45); method,</text>
 <text text-anchor="middle" x="5118.29" y="-4526.95" font-family="Helvetica,sans-Serif" font-size="9.00">test on published years and</text>
 <text text-anchor="middle" x="5118.29" y="-4517.2" font-family="Helvetica,sans-Serif" font-size="9.00">against the SAAQ&#39;s published</text>
 <text text-anchor="middle" x="5118.29" y="-4507.45" font-family="Helvetica,sans-Serif" font-size="9.00">counts of 2023–2024, results (with</text>
