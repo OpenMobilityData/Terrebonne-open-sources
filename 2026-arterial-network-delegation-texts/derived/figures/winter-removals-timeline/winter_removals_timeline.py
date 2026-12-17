@@ -14,26 +14,26 @@ W=["2019–20","2020–21","2021–22","2022–23","2023–24","2024–25","2025
 TEXT={
  "en":{"r1":"Avenue Lajoie, Outremont","r1s":"about 200 m, partly arterial","r1w":"Borough by-laws; a standing\nwinter rule since April 2026",
   "r2":"District central, Ahuntsic-Cartierville","r2s":"about 3.6 km, nearly all arterial","r2w":"Notice to residents;\nno council resolution found",
-  "r3":"Rue de Terrebonne, CDN-NDG","r3s":"2.45 km, all arterial; built 2024","r3w":"Offer to City council voted Nov. 2, 2026;\nnot on the agenda posted for Dec. 1",
+  "r3":"Rue de Terrebonne, CDN-NDG","r3s":"2.45 km, all arterial; built 2024","r3w":"Offer to City council voted Nov. 2, 2026;\nput off on Dec. 1 to « next winter »",
   "none":"none found","by":"Decided by","vote":"City council vote","kept":"kept","park":"parking","ann":"announced",
   "title":"Protected bike lanes on Montréal's arterial network converted to parking for the winter: no City council vote found",
   "sub":"Each cell is one winter. Cases found so far; not a complete inventory. Off-street and gravel multi-use paths are not included.",
   "l1":"Protected lane kept in winter","l2":"Out of winter service, parking allowed in its place","l3":"Same, announced for this winter","l4":"No information found","l5":"Not yet built",
-  "src":"Sources: Outremont file 1255069030 and by-laws AO-548 to AO-722; City arterial-network and cycling data;\nAhuntsic-Cartierville notice, Oct. 28, 2026; CDN-NDG file 1266880005; City council minutes, Jan. 2020 to Sept. 2026; CDN-NDG agenda of Dec. 1, 2026.  November 28, 2026."},
+  "src":"Sources: Outremont file 1255069030 and by-laws AO-548 to AO-722; City arterial-network and cycling data;\nAhuntsic-Cartierville notice, Oct. 28, 2026; CDN-NDG file 1266880005; City council minutes, Jan. 2020 to Sept. 2026; CDN-NDG sitting of Dec. 1, 2026.  December 17, 2026."},
  "fr":{"r1":"Avenue Lajoie, Outremont","r1s":"environ 200 m, en partie artériel","r1w":"Règlements d'arrondissement; règle\nhivernale permanente depuis avril 2026",
   "r2":"District central, Ahuntsic-Cartierville","r2s":"environ 3,6 km, presque tout artériel","r2w":"Avis au voisinage;\naucune résolution du conseil trouvée",
-  "r3":"Rue de Terrebonne, CDN-NDG","r3s":"2,45 km, tout artériel; aménagée en 2024","r3w":"Offre au conseil municipal votée le\n2 nov. 2026; pas à l'ordre du jour\npublié du 1er déc.",
+  "r3":"Rue de Terrebonne, CDN-NDG","r3s":"2,45 km, tout artériel; aménagée en 2024","r3w":"Offre au conseil municipal votée le\n2 nov. 2026; reportée le 1er déc.\nà « l'hiver prochain »",
   "none":"aucun trouvé","by":"Décidé par","vote":"Vote du conseil municipal","kept":"gardée","park":"stationn.","ann":"annoncé",
   "title":"Pistes cyclables protégées du réseau artériel de Montréal converties en stationnement l'hiver : aucun vote du conseil municipal trouvé",
   "sub":"Chaque case est un hiver. Cas trouvés à ce jour; inventaire non exhaustif. Les sentiers hors rue et en gravier ne sont pas inclus.",
   "l1":"Piste protégée gardée l'hiver","l2":"Hors service l'hiver, stationnement permis à sa place","l3":"Idem, annoncé pour cet hiver","l4":"Aucune information trouvée","l5":"Pas encore aménagée",
-  "src":"Sources : dossier 1255069030 et règlements AO-548 à AO-722 d'Outremont; données de la Ville sur le réseau artériel et le réseau cyclable;\navis d'Ahuntsic-Cartierville, 28 oct. 2026; dossier 1266880005 de CDN-NDG; procès-verbaux du conseil municipal, janv. 2020 à sept. 2026; ordre du jour de CDN-NDG du 1er déc. 2026.  28 novembre 2026."},
+  "src":"Sources : dossier 1255069030 et règlements AO-548 à AO-722 d'Outremont; données de la Ville sur le réseau artériel et le réseau cyclable;\navis d'Ahuntsic-Cartierville, 28 oct. 2026; dossier 1266880005 de CDN-NDG; procès-verbaux du conseil municipal, janv. 2020 à sept. 2026; séance de CDN-NDG du 1er déc. 2026.  17 décembre 2026."},
 }
 for lang,T in TEXT.items():
     ROWS=[
      (T["r1"],T["r1s"],"K K P P K K P P".split(),T["r1w"],T["none"]),
      (T["r2"],T["r2s"],"? ? ? ? ? ? ? P".split(),T["r2w"],T["none"]),
-     (T["r3"],T["r3s"],"- - - - - K K A".split(),T["r3w"],T["none"]),
+     (T["r3"],T["r3s"],"- - - - - K K K".split(),T["r3w"],T["none"]),
     ]
     fig,ax=plt.subplots(figsize=(15.5,5.6),dpi=160); fig.patch.set_facecolor(SURF); ax.set_facecolor(SURF)
     x0=5.7; cw=1.0; ch=0.62; gap=0.06
@@ -59,7 +59,6 @@ for lang,T in TEXT.items():
     ax.text(0,len(ROWS)+0.95,T["title"],fontsize=13,weight="bold",color=INK,va="top")
     ax.text(0,len(ROWS)+0.55,T["sub"],fontsize=9.5,color=MUTED,va="top")
     h=[Patch(fc=KEPT,label=T["l1"]),Patch(fc=PARK,label=T["l2"]),
-       Patch(fc=PARK,hatch="////",ec=SURF,label=T["l3"]),
        Patch(fc=NONE,label=T["l4"]),Patch(fc=SURF,ec="#bdbcb5",ls=":",label=T["l5"])]
     ax.legend(handles=h,loc="lower left",bbox_to_anchor=(0.0,0.13),ncol=5,frameon=False,fontsize=8.8,handlelength=1.6,columnspacing=1.6,labelcolor=INK)
     ax.text(0,-2.25,T["src"],
