@@ -1,6 +1,6 @@
 # Rue de Terrebonne in winter: the numbers on one page (poster)
 
-**Issuer:** the repository's author (see the root README, « About the author »), from public records. **Date:** first built October 20, 2026; rebuilt from the data whenever the inputs change (the build date is printed on the page). **Format:** one sheet (11 × 26 in English, 11 × 28 in French; poster or two-page handout), in English and French.
+**Issuer:** the repository's author (see the root README, « About the author »), from public records. **Date:** first built October 20, 2026; rebuilt from the data whenever the inputs change (the build date is printed on the page). **Format:** one sheet (11 × 29 in English, 11 × 31 in French since December 17, 2026, when the timeline grew; poster or two-page handout), in English and French.
 
 **View:** English [web page](https://openmobilitydata.github.io/Terrebonne-open-sources/2026-poster-winter-numbers/poster_terrebonne_winter_numbers_en.html) · [PDF](poster_terrebonne_winter_numbers_en.pdf) · [preview](poster_terrebonne_winter_numbers_en.png) — Français [page web](https://openmobilitydata.github.io/Terrebonne-open-sources/2026-poster-winter-numbers/poster_terrebonne_winter_numbers_fr.html) · [PDF](poster_terrebonne_winter_numbers_fr.pdf) · [aperçu](poster_terrebonne_winter_numbers_fr.png)
 
@@ -12,7 +12,7 @@ Five numbered panels, each with its sources:
 2. **Speeds on a 30 km/h street.** The 85th-percentile speed (V85) and the share of cars over 30 and over 40 km/h by season, from the two Telraam sensors at King Edward and Draper ([Terrebonne-telraam](https://github.com/OpenMobilityData/Terrebonne-telraam)); daylight hours with at least 20 cars.
 3. **What was said, and what the counter shows.** The figures given at council on October 6 and October 19, 2026 ("99 %", "8 … 4 cyclists", "3.6 %") beside the counter's figures (40 a day; 7.6 % of the rest-of-year daily rate; the share-of-year arithmetic), with the violin plot of the winter days.
 4. **The weather.** Last winter at Trudeau airport (Environment Canada station 7025251) and the day behind the "8", January 29, 2025, with the citizen sensors' counts that day.
-5. **The timeline.** Dated decisions and requests from the 2024 approvals to the December 2026 votes, from the council records and the access-request bundle.
+5. **The timeline.** Dated decisions and requests from the 2024 approvals to the borough council sitting of December 1, 2026, at which the borough mayor said the winter change would not be made this winter, from the council records, the access-request releases (2026-581, 2026-634), the agenda of December 1, 2026 and the press. Revised December 17, 2026: the councillor's « before Christmas 2026 » is his written statement (the Gazette, October 7; his card, October 9), not a line of the October 6 address; the August 13 e-mail asks for a study of one scenario (« permanent » was this poster's word, not the document's).
 
 Quotations are checked by ear against the recordings (borough council October 6, 2026, webcast 0k_KZf9uxTk; City council October 19, 2026, rii3nUTuKRE; CBC *Daybreak*, October 9, 2026). Figures are reproducible from [Terrebonne-access-requests](https://github.com/OpenMobilityData/Terrebonne-access-requests) (2026-581, `derived/figures/`) and Terrebonne-telraam.
 
@@ -32,6 +32,8 @@ Quotations are checked by ear against the recordings (borough council October 6,
 | `templates/poster_en.html`, `poster_fr.html`, `poster.css` | this folder | The prose, in both languages, with `{{placeholders}}` for every number |
 
 Order after new data: rebuild the figures in the access-requests repository, run `telraam_summaries.py` in the Telraam repository, then `build_poster.py` here; commit all three.
+
+**Telraam inputs pinned (December 17, 2026).** Since the Telraam repository's pull from the Telraam API of November 9, 2026, its `speeds_by_season.csv` carries no share of cars over 30 and over 40 km/h (the API rows used do not give them), so panel 2 cannot be rebuilt from the current files. The poster is built with the two Telraam tables as they were on October 20, 2026 (Terrebonne-telraam commit `67de7f9`), copied in [`inputs/telraam_2026-10-20/`](inputs/telraam_2026-10-20/): `python3 build_poster.py --telraam=inputs/telraam_2026-10-20`. Panels 2 and 4 are therefore unchanged from the version of November 2, 2026; the Telraam data on the page end on May 4, 2026.
 
 ## Files
 

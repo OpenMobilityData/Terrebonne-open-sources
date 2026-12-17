@@ -115,7 +115,7 @@ def main():
         with tempfile.TemporaryDirectory() as td:
             light = os.path.join(td, 'light.html')
             open(light, 'w', encoding='utf-8').write(out.replace(f'<html lang="{lang}">', f'<html lang="{lang}" data-theme="light">').replace('src="poster_assets/', f'src="file://{HERE}/poster_assets/'))
-            subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--hide-scrollbars', '--window-size=1100,2200', f'--screenshot={html_path[:-5]}.png', f'file://{light}'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=120)
+            subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--hide-scrollbars', f'--window-size=1100,{2700 if lang == "fr" else 2560}', f'--screenshot={html_path[:-5]}.png', f'file://{light}'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=120)
         print('rendered', os.path.basename(pdf), 'and .png')
     print({k: (round(v, 2) if isinstance(v, float) else v) for k, v in F.items() if not k.startswith('_')})
 
